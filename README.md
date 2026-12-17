@@ -1,6 +1,8 @@
 # Global Waves - Audio Player
 
-**Global Waves** is a Java backend for a scalable music streaming platform similar to Spotify. It simulates various user interactions within an audio application. Multiple users can interact with the app simultaneously, with an admin managing their activities. It supports 500+ concurrent users, content pages, user profiles, playback options, search & filtering, analytics, and ad monetization.
+**Global Waves** is a Java backend for a scalable music streaming platform similar to Spotify. It simulates various user interactions within an audio application. Multiple users can interact with the app simultaneously, with an admin managing their activities. It supports content pages, user profiles, playback options, search & filtering, analytics, and ad monetization.
+
+**Design patterns:** **Visitor** for the page system (each page type is printed by its own visitor method) and **Singleton** for the `Admin`, which owns the application's data and statistics.
 
 #### Contributor: Dumitrașcu Filip-Teodor
 
